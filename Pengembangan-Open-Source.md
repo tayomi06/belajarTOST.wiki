@@ -1,4 +1,3 @@
-# Pengembangan Open Source 
 ## The Cathedral and The Bazaar
 ### Sejarah dan Definisi
 Essay tentang metode Software Engineering dari Eric S. Raymond dipresentasikan di Linux Kongress pada May 27, 1997.
